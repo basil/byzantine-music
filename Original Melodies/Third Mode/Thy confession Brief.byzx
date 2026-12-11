@@ -1,6 +1,6 @@
 {
   "version": "1.1",
-  "appVersion": "0.5.52",
+  "appVersion": "0.5.61",
   "pageSetup": {
     "pageSize": "Letter",
     "pageSizeUnit": "in",
@@ -16,6 +16,17 @@
     "showFooter": true,
     "richHeaderFooter": true,
     "firstPageNumber": 1,
+    "footnoteFormat": "numbers",
+    "footnoteNumbering": "continuous",
+    "footnoteLocation": "bottomOfPage",
+    "footnoteSymbolSequence": "standard",
+    "footnoteReferenceParentheses": true,
+    "showFootnoteHorizontalRule": true,
+    "footnoteHorizontalRuleLength": 40,
+    "footnoteSpaceAboveRule": 8,
+    "footnoteSpaceBelowRule": 3.466666666666667,
+    "footnoteRuleThickness": 1.3333333333333333,
+    "footnoteRuleColor": "#000000",
     "lineHeight": 72.96000000000001,
     "lyricsVerticalOffset": -4.800000000000001,
     "lyricsMinimumSpacing": 4.800000000000001,
@@ -27,10 +38,6 @@
     "neumeDefaultStrokeWidth": 0,
     "alternateLineDefaultFontSize": 16,
     "alternateLineDefaultColor": "#ED0000",
-    "modeKeyDefaultColor": "#C80831",
-    "modeKeyDefaultStrokeWidth": 0,
-    "modeKeyDefaultFontSize": 26.666666666666668,
-    "modeKeyDefaultHeightAdjustment": 0,
     "accidentalDefaultColor": "#C80831",
     "accidentalDefaultStrokeWidth": 0,
     "fthoraDefaultColor": "#C80831",
@@ -133,8 +140,57 @@
       "fontFamily": "Zapf Renaissance Antiqua",
       "fontSize": 64,
       "color": "#C80831"
+    },
+    {
+      "id": "initial-martyria",
+      "displayName": "Initial Martyria",
+      "parentStyleId": "default-text",
+      "fontSize": 19.333333333333332,
+      "color": "#C80831"
+    },
+    {
+      "id": "initial-martyria-greek",
+      "displayName": "Initial Martyria (Greek)",
+      "parentStyleId": "initial-martyria",
+      "fontFamily": "GFS Didot"
+    },
+    {
+      "id": "footnote-text",
+      "displayName": "Footnote Text",
+      "parentStyleId": "default-text",
+      "fontSize": 13.333333333333334
+    },
+    {
+      "id": "footnote-body-marker",
+      "displayName": "Footnote Body Marker",
+      "parentStyleId": "footnote-text"
+    },
+    {
+      "id": "footnote-reference",
+      "displayName": "Footnote Reference",
+      "parentStyleId": "default-text",
+      "color": "#ED0000"
     }
   ],
+  "initialMartyriaStyles": [
+    {
+      "id": "3d5684a9-3f49-4c4b-b79b-f2eb5dcac5f0",
+      "displayName": "Neume Font",
+      "structure": {
+        "transliterateNoteNames": false,
+        "languageId": "el",
+        "numeralKind": "ordinal",
+        "numeralQualifier": "postnominal",
+        "modeNamingScheme": "authentic-counterpart",
+        "modeIdentificationMethod": "mode-sign"
+      },
+      "paragraphStyleId": "initial-martyria",
+      "greekParagraphStyleId": "initial-martyria-greek",
+      "useOrdinalForms": true,
+      "lettering": "music-font"
+    }
+  ],
+  "defaultInitialMartyriaStyleId": "3d5684a9-3f49-4c4b-b79b-f2eb5dcac5f0",
   "headers": {
     "default": {
       "elements": [
@@ -246,7 +302,7 @@
           "modeChangePhysicalNote": "Pa",
           "modeChangeScale": "Diatonic",
           "modeChangeBpm": 120,
-          "height": 18.66664333518492,
+          "height": 26.666667938232422,
           "marginTop": 0,
           "marginBottom": 0
         }
@@ -401,15 +457,10 @@
         "scaleNote": "Ga",
         "martyria": "ModeSign.NanaOld",
         "note": "ModeSign.Ga",
-        "color": "#C80831",
-        "fontSize": 26.666666666666668,
-        "strokeWidth": 0,
-        "height": 49,
-        "heightAdjustment": 0,
+        "height": 41.86666666666667,
         "marginTop": 0,
         "marginBottom": 0,
         "bpm": 120,
-        "useDefaultStyle": true,
         "ambitusLowNote": "Pa",
         "ambitusLowRootSign": "Alpha",
         "ambitusHighNote": "Pa",
@@ -1212,14 +1263,14 @@
         "elementType": "Martyria",
         "note": "Thi",
         "rootSign": "DeltaDotted",
-        "scale": "Diatonic"
+        "scale": "Diatonic",
+        "measureBarLeft": "MeasureBarTopAbove"
       },
       {
         "id": 112,
         "elementType": "Note",
         "quantitativeNeume": "Oligon",
         "vocalExpressionNeume": "Psifiston",
-        "measureBarLeft": "MeasureBarTop",
         "ison": "Ison.Ga",
         "lyrics": "un",
         "isMelisma": true,
@@ -1296,9 +1347,6 @@
         "rootSign": "Nana",
         "scale": "Diatonic",
         "alignRight": true
-      },
-      {
-        "elementType": "Empty"
       }
     ],
     "lyrics": {
