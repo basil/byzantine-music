@@ -177,8 +177,8 @@
       "id": "446f3558-2444-4a12-8269-d5a18d7d252c",
       "displayName": "Neume Font",
       "structure": {
-        "transliterateNoteNames": false,
         "languageId": "el",
+        "transliterateNoteNames": false,
         "numeralKind": "ordinal",
         "numeralQualifier": "postnominal",
         "modeNamingScheme": "authentic-counterpart",
@@ -1491,8 +1491,8 @@
       {
         "id": 195,
         "elementType": "Note",
-        "quantitativeNeume": "OligonPlusKentimaBelow",
-        "timeNeume": "Klasma_Top",
+        "quantitativeNeume": "OligonPlusKentimaAbove",
+        "timeNeume": "Klasma_Bottom",
         "vocalExpressionNeume": "Psifiston",
         "ison": "Ison.Thi",
         "lyrics": "who"
@@ -1511,16 +1511,30 @@
         "id": 197,
         "elementType": "Note",
         "quantitativeNeume": "Apostrophos",
-        "timeNeume": "Klasma_Top",
         "measureBarLeft": "MeasureBarTop",
-        "lyrics": "out"
+        "vareia": true,
+        "lyrics": "out",
+        "isMelisma": true,
+        "isMelismaStart": true
+      },
+      {
+        "id": 328,
+        "elementType": "Note",
+        "quantitativeNeume": "Apostrophos",
+        "gorgonNeume": "Gorgon_Top",
+        "isMelisma": true
+      },
+      {
+        "id": 329,
+        "elementType": "Note",
+        "quantitativeNeume": "Oligon",
+        "isMelisma": true
       },
       {
         "id": 198,
         "elementType": "Note",
-        "quantitativeNeume": "Apostrophos",
+        "quantitativeNeume": "Oligon",
         "timeNeume": "Klasma_Top",
-        "accidental": "Sharp_2_Left",
         "lyrics": "cor",
         "isMelisma": true,
         "isMelismaStart": true,
@@ -1529,7 +1543,7 @@
       {
         "id": 199,
         "elementType": "Note",
-        "quantitativeNeume": "Oligon",
+        "quantitativeNeume": "Elaphron",
         "timeNeume": "Klasma_Top",
         "measureBarLeft": "MeasureBarTop",
         "lyrics": "rup",
@@ -2013,7 +2027,7 @@
       }
     ],
     "lyrics": {
-      "text": "It is tru-ly meet to call___ thee bless----ed,___ the The---o-to----kos, the ev-er---bless---ed__ and all--im-mac---u----late___ and Moth---er__ of____ our____ God. More hon-’ra-ble than__ the Cher---u----bim,___ and be---yond__ com---pare more___ glo--ri--ous___ than___ the__ Ser----a----phim, who with-out cor-rup-----tion__ gav--est birth___ to__ God____ the____ Word, the ver-y__ The-o-to------kos,__ thee do__ we mag----ni---fy._____"
+      "text": "It is tru-ly meet to call___ thee bless----ed,___ the The---o-to----kos, the ev-er---bless---ed__ and all--im-mac---u----late___ and Moth---er__ of____ our____ God. More hon-’ra-ble than__ the Cher---u----bim,___ and be---yond__ com---pare more___ glo--ri--ous___ than___ the__ Ser----a----phim, who with-out___ cor-rup-----tion__ gav--est birth___ to__ God____ the____ Word, the ver-y__ The-o-to------kos,__ thee do__ we mag----ni---fy._____"
     }
   }
 }
