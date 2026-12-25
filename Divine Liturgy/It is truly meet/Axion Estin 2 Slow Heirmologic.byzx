@@ -145,14 +145,15 @@
       "id": "initial-martyria",
       "displayName": "Initial Martyria",
       "parentStyleId": "default-text",
-      "fontSize": 19.333333333333332,
+      "fontSubfamily": "A Italic",
       "color": "#C80831"
     },
     {
       "id": "initial-martyria-greek",
       "displayName": "Initial Martyria (Greek)",
       "parentStyleId": "initial-martyria",
-      "fontFamily": "GFS Didot"
+      "fontFamily": "Lyon Text LCG",
+      "fontSubfamily": "Italic"
     },
     {
       "id": "footnote-text",
@@ -188,9 +189,26 @@
       "greekParagraphStyleId": "initial-martyria-greek",
       "useOrdinalForms": true,
       "lettering": "music-font"
+    },
+    {
+      "id": "9a8c5d94-246b-464f-a11c-1ebf60a1880a",
+      "displayName": "English",
+      "structure": {
+        "languageId": "en",
+        "transliterateNoteNames": false,
+        "numeralKind": "ordinal",
+        "numeralQualifier": "prenominal",
+        "modeNamingScheme": "authentic-counterpart",
+        "modeIdentificationMethod": "text",
+        "numeralStyle": "words"
+      },
+      "paragraphStyleId": "initial-martyria",
+      "greekParagraphStyleId": "initial-martyria-greek",
+      "useOrdinalForms": true,
+      "lettering": "text"
     }
   ],
-  "defaultInitialMartyriaStyleId": "446f3558-2444-4a12-8269-d5a18d7d252c",
+  "defaultInitialMartyriaStyleId": "9a8c5d94-246b-464f-a11c-1ebf60a1880a",
   "headers": {
     "default": {
       "elements": [
@@ -302,7 +320,7 @@
           "modeChangePhysicalNote": "Pa",
           "modeChangeScale": "Diatonic",
           "modeChangeBpm": 120,
-          "height": 26.666667938232422,
+          "height": 26,
           "marginTop": 0,
           "marginBottom": 0
         }
@@ -321,7 +339,7 @@
           "modeChangePhysicalNote": "Pa",
           "modeChangeScale": "Diatonic",
           "modeChangeBpm": 120,
-          "height": 20,
+          "height": 19,
           "marginTop": 0,
           "marginBottom": 0
         }
@@ -340,7 +358,7 @@
           "modeChangePhysicalNote": "Pa",
           "modeChangeScale": "Diatonic",
           "modeChangeBpm": 120,
-          "height": 20,
+          "height": 19,
           "marginTop": 0,
           "marginBottom": 0
         }
@@ -359,7 +377,7 @@
           "modeChangePhysicalNote": "Pa",
           "modeChangeScale": "Diatonic",
           "modeChangeBpm": 120,
-          "height": 20,
+          "height": 19,
           "marginTop": 0,
           "marginBottom": 0
         }
@@ -378,7 +396,7 @@
           "modeChangePhysicalNote": "Pa",
           "modeChangeScale": "Diatonic",
           "modeChangeBpm": 120,
-          "height": 20,
+          "height": 19,
           "marginTop": 0,
           "marginBottom": 0
         }
@@ -398,22 +416,7 @@
         "modeChangePhysicalNote": "Pa",
         "modeChangeScale": "Diatonic",
         "modeChangeBpm": 120,
-        "height": 28.666667938232422,
-        "marginTop": 0,
-        "marginBottom": 8
-      },
-      {
-        "id": 3,
-        "elementType": "RichTextBox",
-        "content": "<p class=\"neanes-paragraph-style-default-text\" style=\"text-align:center;\"><span style=\"font-family:'Valkyrie OT A Italic', Valkyrie OT,Neanes;font-style:italic;font-weight:400;\">Second Mode</span></p>",
-        "contentBottom": "",
-        "contentLeft": "",
-        "contentRight": "",
-        "contentCenter": "",
-        "modeChangePhysicalNote": "Pa",
-        "modeChangeScale": "Diatonic",
-        "modeChangeBpm": 120,
-        "height": 18.666667938232422,
+        "height": 29,
         "marginTop": 0,
         "marginBottom": 8
       },
@@ -428,7 +431,7 @@
         "modeChangePhysicalNote": "Pa",
         "modeChangeScale": "Diatonic",
         "modeChangeBpm": 120,
-        "height": 18.666667938232422,
+        "height": 19,
         "marginTop": 0,
         "marginBottom": 8
       },
@@ -443,7 +446,7 @@
         "martyria": "ModeSign.SoftChromatic2",
         "note": "ModeSign.Thi",
         "fthoraAboveNote": "SoftChromaticThi_Top",
-        "height": 41.86666666666667,
+        "height": 31.066666666666666,
         "marginTop": 0,
         "marginBottom": 0,
         "bpm": 120,

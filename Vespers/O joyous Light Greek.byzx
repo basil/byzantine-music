@@ -1,6 +1,6 @@
 {
   "version": "1.1",
-  "appVersion": "0.5.59",
+  "appVersion": "0.5.61",
   "pageSetup": {
     "pageSize": "Letter",
     "pageSizeUnit": "in",
@@ -16,6 +16,17 @@
     "showFooter": true,
     "richHeaderFooter": true,
     "firstPageNumber": 1,
+    "footnoteFormat": "numbers",
+    "footnoteNumbering": "continuous",
+    "footnoteLocation": "bottomOfPage",
+    "footnoteSymbolSequence": "standard",
+    "footnoteReferenceParentheses": true,
+    "showFootnoteHorizontalRule": true,
+    "footnoteHorizontalRuleLength": 40,
+    "footnoteSpaceAboveRule": 8,
+    "footnoteSpaceBelowRule": 3.466666666666667,
+    "footnoteRuleThickness": 1.3333333333333333,
+    "footnoteRuleColor": "#000000",
     "lineHeight": 72.96000000000001,
     "lyricsVerticalOffset": -1.92,
     "lyricsMinimumSpacing": 4.800000000000001,
@@ -27,10 +38,6 @@
     "neumeDefaultStrokeWidth": 0,
     "alternateLineDefaultFontSize": 16,
     "alternateLineDefaultColor": "#ED0000",
-    "modeKeyDefaultColor": "#C80831",
-    "modeKeyDefaultStrokeWidth": 0,
-    "modeKeyDefaultFontSize": 26.666666666666668,
-    "modeKeyDefaultHeightAdjustment": 0,
     "accidentalDefaultColor": "#C80831",
     "accidentalDefaultStrokeWidth": 0,
     "fthoraDefaultColor": "#C80831",
@@ -133,8 +140,73 @@
       "fontFamily": "GFS Heraklit",
       "fontSize": 64,
       "color": "#C80831"
+    },
+    {
+      "id": "initial-martyria",
+      "displayName": "Initial Martyria",
+      "parentStyleId": "default-text",
+      "color": "#C80831"
+    },
+    {
+      "id": "initial-martyria-greek",
+      "displayName": "Initial Martyria (Greek)",
+      "parentStyleId": "initial-martyria",
+      "fontFamily": "GFS Heraklit"
+    },
+    {
+      "id": "footnote-text",
+      "displayName": "Footnote Text",
+      "parentStyleId": "default-text",
+      "fontSize": 13.333333333333334
+    },
+    {
+      "id": "footnote-body-marker",
+      "displayName": "Footnote Body Marker",
+      "parentStyleId": "footnote-text"
+    },
+    {
+      "id": "footnote-reference",
+      "displayName": "Footnote Reference",
+      "parentStyleId": "default-text",
+      "color": "#ED0000"
     }
   ],
+  "initialMartyriaStyles": [
+    {
+      "id": "a8fd4a22-d43c-403c-ac2c-5c0e953afdf4",
+      "displayName": "Neume Font",
+      "structure": {
+        "languageId": "el",
+        "transliterateNoteNames": false,
+        "numeralKind": "ordinal",
+        "numeralQualifier": "postnominal",
+        "modeNamingScheme": "authentic-counterpart",
+        "modeIdentificationMethod": "mode-sign"
+      },
+      "paragraphStyleId": "initial-martyria",
+      "greekParagraphStyleId": "initial-martyria-greek",
+      "useOrdinalForms": true,
+      "lettering": "music-font"
+    },
+    {
+      "id": "185a37cb-9cc6-4af0-bf83-043c83d05d82",
+      "displayName": "Greek",
+      "structure": {
+        "languageId": "el",
+        "transliterateNoteNames": false,
+        "numeralKind": "ordinal",
+        "numeralQualifier": "postnominal",
+        "modeNamingScheme": "authentic-counterpart",
+        "modeIdentificationMethod": "text",
+        "numeralStyle": "alphabetic-numerals"
+      },
+      "paragraphStyleId": "initial-martyria",
+      "greekParagraphStyleId": "initial-martyria-greek",
+      "useOrdinalForms": true,
+      "lettering": "text"
+    }
+  ],
+  "defaultInitialMartyriaStyleId": "185a37cb-9cc6-4af0-bf83-043c83d05d82",
   "headers": {
     "default": {
       "elements": [
@@ -246,7 +318,7 @@
           "modeChangePhysicalNote": "Pa",
           "modeChangeScale": "Diatonic",
           "modeChangeBpm": 120,
-          "height": 19.33333396911621,
+          "height": 20,
           "marginTop": 0,
           "marginBottom": 0
         }
@@ -342,22 +414,7 @@
         "modeChangePhysicalNote": "Pa",
         "modeChangeScale": "Diatonic",
         "modeChangeBpm": 120,
-        "height": 30,
-        "marginTop": 0,
-        "marginBottom": 8
-      },
-      {
-        "id": 3,
-        "elementType": "RichTextBox",
-        "content": "<p class=\"neanes-paragraph-style-default-text\" style=\"text-align:center;\"><span style=\"font-family:&quot;GFS Heraklit&quot;, &quot;Source Serif&quot;;font-size:16px;\">Ήχος Δεύτερος</span></p>",
-        "contentBottom": "",
-        "contentLeft": "",
-        "contentRight": "",
-        "contentCenter": "",
-        "modeChangePhysicalNote": "Pa",
-        "modeChangeScale": "Diatonic",
-        "modeChangeBpm": 120,
-        "height": 21.33333396911621,
+        "height": 31,
         "marginTop": 0,
         "marginBottom": 8
       },
@@ -372,7 +429,7 @@
         "modeChangePhysicalNote": "Pa",
         "modeChangeScale": "Diatonic",
         "modeChangeBpm": 120,
-        "height": 21.33333396911621,
+        "height": 22,
         "marginTop": 0,
         "marginBottom": 8
       },
@@ -387,15 +444,10 @@
         "martyria": "ModeSign.SoftChromatic2",
         "note": "ModeSign.Thi",
         "fthoraAboveNote": "SoftChromaticThi_Top",
-        "color": "#C80831",
-        "fontSize": 26.666666666666668,
-        "strokeWidth": 0,
-        "height": 49,
-        "heightAdjustment": 0,
+        "height": 36.094,
         "marginTop": 0,
         "marginBottom": 0,
         "bpm": 120,
-        "useDefaultStyle": true,
         "ambitusLowNote": "Pa",
         "ambitusLowRootSign": "Alpha",
         "ambitusHighNote": "Pa",
@@ -2272,9 +2324,6 @@
         "rootSign": "SoftChromaticSquiggle",
         "scale": "SoftChromatic",
         "alignRight": true
-      },
-      {
-        "elementType": "Empty"
       }
     ],
     "lyrics": {

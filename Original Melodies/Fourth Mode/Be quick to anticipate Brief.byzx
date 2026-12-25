@@ -145,14 +145,15 @@
       "id": "initial-martyria",
       "displayName": "Initial Martyria",
       "parentStyleId": "default-text",
-      "fontSize": 19.333333333333332,
+      "fontSubfamily": "A Italic",
       "color": "#C80831"
     },
     {
       "id": "initial-martyria-greek",
       "displayName": "Initial Martyria (Greek)",
       "parentStyleId": "initial-martyria",
-      "fontFamily": "GFS Didot"
+      "fontFamily": "Lyon Text LCG",
+      "fontSubfamily": "Italic"
     },
     {
       "id": "footnote-text",
@@ -177,8 +178,8 @@
       "id": "dec72a40-dd84-4ec5-aad1-7b56b3dd098b",
       "displayName": "Neume Font",
       "structure": {
-        "transliterateNoteNames": false,
         "languageId": "el",
+        "transliterateNoteNames": false,
         "numeralKind": "ordinal",
         "numeralQualifier": "postnominal",
         "modeNamingScheme": "authentic-counterpart",
@@ -188,9 +189,26 @@
       "greekParagraphStyleId": "initial-martyria-greek",
       "useOrdinalForms": true,
       "lettering": "music-font"
+    },
+    {
+      "id": "ffa974b5-ba65-444f-be9f-4cab89670833",
+      "displayName": "English",
+      "structure": {
+        "languageId": "en",
+        "transliterateNoteNames": false,
+        "numeralKind": "ordinal",
+        "numeralQualifier": "prenominal",
+        "modeNamingScheme": "authentic-counterpart",
+        "modeIdentificationMethod": "text",
+        "numeralStyle": "words"
+      },
+      "paragraphStyleId": "initial-martyria",
+      "greekParagraphStyleId": "initial-martyria-greek",
+      "useOrdinalForms": true,
+      "lettering": "text"
     }
   ],
-  "defaultInitialMartyriaStyleId": "dec72a40-dd84-4ec5-aad1-7b56b3dd098b",
+  "defaultInitialMartyriaStyleId": "ffa974b5-ba65-444f-be9f-4cab89670833",
   "headers": {
     "default": {
       "elements": [
@@ -302,7 +320,7 @@
           "modeChangePhysicalNote": "Pa",
           "modeChangeScale": "Diatonic",
           "modeChangeBpm": 120,
-          "height": 26.666667938232422,
+          "height": 26,
           "marginTop": 0,
           "marginBottom": 0
         }
@@ -321,7 +339,7 @@
           "modeChangePhysicalNote": "Pa",
           "modeChangeScale": "Diatonic",
           "modeChangeBpm": 120,
-          "height": 20,
+          "height": 19,
           "marginTop": 0,
           "marginBottom": 0
         }
@@ -340,7 +358,7 @@
           "modeChangePhysicalNote": "Pa",
           "modeChangeScale": "Diatonic",
           "modeChangeBpm": 120,
-          "height": 20,
+          "height": 19,
           "marginTop": 0,
           "marginBottom": 0
         }
@@ -359,7 +377,7 @@
           "modeChangePhysicalNote": "Pa",
           "modeChangeScale": "Diatonic",
           "modeChangeBpm": 120,
-          "height": 20,
+          "height": 19,
           "marginTop": 0,
           "marginBottom": 0
         }
@@ -378,7 +396,7 @@
           "modeChangePhysicalNote": "Pa",
           "modeChangeScale": "Diatonic",
           "modeChangeBpm": 120,
-          "height": 20,
+          "height": 19,
           "marginTop": 0,
           "marginBottom": 0
         }
@@ -398,7 +416,7 @@
         "modeChangePhysicalNote": "Pa",
         "modeChangeScale": "Diatonic",
         "modeChangeBpm": 120,
-        "height": 28.666667938232422,
+        "height": 29,
         "marginTop": 0,
         "marginBottom": 8
       },
@@ -413,14 +431,14 @@
         "modeChangePhysicalNote": "Pa",
         "modeChangeScale": "Diatonic",
         "modeChangeBpm": 120,
-        "height": 20.666667938232422,
+        "height": 21,
         "marginTop": 0,
         "marginBottom": 8
       },
       {
         "id": 3,
         "elementType": "RichTextBox",
-        "content": "<p class=\"neanes-paragraph-style-default-text\" style=\"text-align:center;\"><span style=\"font-family:'Valkyrie OT A Italic', Valkyrie OT,Neanes;font-style:italic;font-weight:400;\">Sessional Hymn of the Crucifixion at Wednesday Matins, Fourth Mode</span></p>",
+        "content": "<p class=\"neanes-paragraph-style-default-text\" style=\"text-align:center;\"><span style=\"font-family:'Valkyrie OT A Italic', Valkyrie OT,Neanes;font-style:italic;font-weight:400;\">Sessional Hymn of the Crucifixion at Wednesday Matins</span></p>",
         "contentBottom": "",
         "contentLeft": "",
         "contentRight": "",
@@ -428,7 +446,7 @@
         "modeChangePhysicalNote": "Pa",
         "modeChangeScale": "Diatonic",
         "modeChangeBpm": 120,
-        "height": 18.666667938232422,
+        "height": 19,
         "marginTop": 0,
         "marginBottom": 8
       },
@@ -443,7 +461,7 @@
         "modeChangePhysicalNote": "Pa",
         "modeChangeScale": "Diatonic",
         "modeChangeBpm": 120,
-        "height": 18.666667938232422,
+        "height": 19,
         "marginTop": 0,
         "marginBottom": 8
       },
@@ -458,7 +476,7 @@
         "martyria": "ModeSign.DeltaWithDeltaHat",
         "note": "ModeSign.Thi",
         "fthoraAboveNote": "SoftChromaticThi_Top",
-        "height": 41.86666666666667,
+        "height": 31.066666666666666,
         "marginTop": 0,
         "marginBottom": 0,
         "bpm": 120,
@@ -1068,7 +1086,7 @@
         "modeChangePhysicalNote": "Pa",
         "modeChangeScale": "Diatonic",
         "modeChangeBpm": 120,
-        "height": 18.666666666666668,
+        "height": 19,
         "marginTop": 12,
         "marginBottom": 8
       },

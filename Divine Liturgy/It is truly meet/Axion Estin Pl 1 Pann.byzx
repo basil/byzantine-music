@@ -145,14 +145,15 @@
       "id": "initial-martyria",
       "displayName": "Initial Martyria",
       "parentStyleId": "default-text",
-      "fontSize": 19.333333333333332,
+      "fontSubfamily": "A Italic",
       "color": "#C80831"
     },
     {
       "id": "initial-martyria-greek",
       "displayName": "Initial Martyria (Greek)",
       "parentStyleId": "initial-martyria",
-      "fontFamily": "GFS Didot"
+      "fontFamily": "Lyon Text LCG",
+      "fontSubfamily": "Italic"
     },
     {
       "id": "footnote-text",
@@ -177,8 +178,8 @@
       "id": "702dc584-6d86-477c-b210-c209deb3946c",
       "displayName": "Neume Font",
       "structure": {
-        "transliterateNoteNames": false,
         "languageId": "el",
+        "transliterateNoteNames": false,
         "numeralKind": "ordinal",
         "numeralQualifier": "postnominal",
         "modeNamingScheme": "authentic-counterpart",
@@ -188,9 +189,26 @@
       "greekParagraphStyleId": "initial-martyria-greek",
       "useOrdinalForms": true,
       "lettering": "music-font"
+    },
+    {
+      "id": "d9f0c536-4f8b-4f72-b1ed-eb6e69b31c3f",
+      "displayName": "English",
+      "structure": {
+        "languageId": "en",
+        "transliterateNoteNames": false,
+        "numeralKind": "ordinal",
+        "numeralQualifier": "prenominal",
+        "modeNamingScheme": "authentic-counterpart",
+        "modeIdentificationMethod": "text",
+        "numeralStyle": "words"
+      },
+      "paragraphStyleId": "initial-martyria",
+      "greekParagraphStyleId": "initial-martyria-greek",
+      "useOrdinalForms": true,
+      "lettering": "text"
     }
   ],
-  "defaultInitialMartyriaStyleId": "702dc584-6d86-477c-b210-c209deb3946c",
+  "defaultInitialMartyriaStyleId": "d9f0c536-4f8b-4f72-b1ed-eb6e69b31c3f",
   "headers": {
     "default": {
       "elements": [
@@ -302,7 +320,7 @@
           "modeChangePhysicalNote": "Pa",
           "modeChangeScale": "Diatonic",
           "modeChangeBpm": 120,
-          "height": 26.666667938232422,
+          "height": 27,
           "marginTop": 0,
           "marginBottom": 0
         }
@@ -321,7 +339,7 @@
           "modeChangePhysicalNote": "Pa",
           "modeChangeScale": "Diatonic",
           "modeChangeBpm": 120,
-          "height": 20,
+          "height": 19,
           "marginTop": 0,
           "marginBottom": 0
         }
@@ -340,7 +358,7 @@
           "modeChangePhysicalNote": "Pa",
           "modeChangeScale": "Diatonic",
           "modeChangeBpm": 120,
-          "height": 20,
+          "height": 19,
           "marginTop": 0,
           "marginBottom": 0
         }
@@ -359,7 +377,7 @@
           "modeChangePhysicalNote": "Pa",
           "modeChangeScale": "Diatonic",
           "modeChangeBpm": 120,
-          "height": 20,
+          "height": 19,
           "marginTop": 0,
           "marginBottom": 0
         }
@@ -378,7 +396,7 @@
           "modeChangePhysicalNote": "Pa",
           "modeChangeScale": "Diatonic",
           "modeChangeBpm": 120,
-          "height": 20,
+          "height": 19,
           "marginTop": 0,
           "marginBottom": 0
         }
@@ -398,39 +416,9 @@
         "modeChangePhysicalNote": "Pa",
         "modeChangeScale": "Diatonic",
         "modeChangeBpm": 120,
-        "height": 28.666667938232422,
+        "height": 28.5,
         "marginTop": 0,
         "marginBottom": 8
-      },
-      {
-        "id": 3,
-        "elementType": "RichTextBox",
-        "content": "<p class=\"neanes-paragraph-style-default-text\" style=\"text-align:center;\"><span style=\"font-family:'Valkyrie OT A Italic', Valkyrie OT,Neanes;font-style:italic;font-weight:400;\">Plagal of First Mode</span></p>",
-        "contentBottom": "",
-        "contentLeft": "",
-        "contentRight": "",
-        "contentCenter": "",
-        "modeChangePhysicalNote": "Pa",
-        "modeChangeScale": "Diatonic",
-        "modeChangeBpm": 120,
-        "height": 18.666667938232422,
-        "marginTop": 0,
-        "marginBottom": 0
-      },
-      {
-        "id": 4,
-        "elementType": "TextBox",
-        "alignment": "center",
-        "content": "",
-        "contentBottom": "",
-        "contentLeft": "",
-        "contentCenter": "",
-        "contentRight": "",
-        "fontSize": 8,
-        "fontSubfamily": "Italic",
-        "height": 10,
-        "marginTop": 0,
-        "marginBottom": 0
       },
       {
         "id": 5,
@@ -443,35 +431,21 @@
         "modeChangePhysicalNote": "Pa",
         "modeChangeScale": "Diatonic",
         "modeChangeBpm": 120,
-        "height": 37.333335876464844,
+        "height": 37.5,
         "marginTop": 0,
-        "marginBottom": 0
-      },
-      {
-        "id": 6,
-        "elementType": "TextBox",
-        "alignment": "center",
-        "content": "",
-        "contentBottom": "",
-        "contentLeft": "",
-        "contentCenter": "",
-        "contentRight": "",
-        "fontSize": 8,
-        "height": 10,
-        "marginTop": 0,
-        "marginBottom": 0
+        "marginBottom": 8
       },
       {
         "id": 7,
         "elementType": "ModeKey",
-        "templateId": 100,
+        "templateId": 500,
         "alignment": "center",
-        "mode": 1,
+        "mode": 5,
         "scale": "Diatonic",
         "scaleNote": "Pa",
-        "martyria": "ModeSign.AlphaWithDeltaHat",
+        "martyria": "ModeSign.Alpha",
         "note": "ModeSign.Pa",
-        "height": 41.86666666666667,
+        "height": 31.761791666666664,
         "marginTop": 0,
         "marginBottom": 0,
         "bpm": 120,

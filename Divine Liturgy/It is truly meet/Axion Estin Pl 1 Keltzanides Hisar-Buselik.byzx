@@ -145,14 +145,15 @@
       "id": "initial-martyria",
       "displayName": "Initial Martyria",
       "parentStyleId": "default-text",
-      "fontSize": 19.333333333333332,
+      "fontSubfamily": "A Italic",
       "color": "#C80831"
     },
     {
       "id": "initial-martyria-greek",
       "displayName": "Initial Martyria (Greek)",
       "parentStyleId": "initial-martyria",
-      "fontFamily": "GFS Didot"
+      "fontFamily": "Lyon Text LCG",
+      "fontSubfamily": "Italic"
     },
     {
       "id": "footnote-text",
@@ -177,8 +178,8 @@
       "id": "24a08f48-37c9-4088-ab6a-21c0e0493e91",
       "displayName": "Neume Font",
       "structure": {
-        "transliterateNoteNames": false,
         "languageId": "el",
+        "transliterateNoteNames": false,
         "numeralKind": "ordinal",
         "numeralQualifier": "postnominal",
         "modeNamingScheme": "authentic-counterpart",
@@ -188,9 +189,26 @@
       "greekParagraphStyleId": "initial-martyria-greek",
       "useOrdinalForms": true,
       "lettering": "music-font"
+    },
+    {
+      "id": "e2ff85df-e336-49ef-82f0-7407f8c92646",
+      "displayName": "English",
+      "structure": {
+        "languageId": "en",
+        "transliterateNoteNames": false,
+        "numeralKind": "ordinal",
+        "numeralQualifier": "prenominal",
+        "modeNamingScheme": "authentic-counterpart",
+        "modeIdentificationMethod": "text",
+        "numeralStyle": "words"
+      },
+      "paragraphStyleId": "initial-martyria",
+      "greekParagraphStyleId": "initial-martyria-greek",
+      "useOrdinalForms": true,
+      "lettering": "text"
     }
   ],
-  "defaultInitialMartyriaStyleId": "24a08f48-37c9-4088-ab6a-21c0e0493e91",
+  "defaultInitialMartyriaStyleId": "e2ff85df-e336-49ef-82f0-7407f8c92646",
   "headers": {
     "default": {
       "elements": [
@@ -302,7 +320,7 @@
           "modeChangePhysicalNote": "Pa",
           "modeChangeScale": "Diatonic",
           "modeChangeBpm": 120,
-          "height": 26.666667938232422,
+          "height": 26,
           "marginTop": 0,
           "marginBottom": 0
         }
@@ -321,7 +339,7 @@
           "modeChangePhysicalNote": "Pa",
           "modeChangeScale": "Diatonic",
           "modeChangeBpm": 120,
-          "height": 20,
+          "height": 19,
           "marginTop": 0,
           "marginBottom": 0
         }
@@ -340,7 +358,7 @@
           "modeChangePhysicalNote": "Pa",
           "modeChangeScale": "Diatonic",
           "modeChangeBpm": 120,
-          "height": 20,
+          "height": 19,
           "marginTop": 0,
           "marginBottom": 0
         }
@@ -359,7 +377,7 @@
           "modeChangePhysicalNote": "Pa",
           "modeChangeScale": "Diatonic",
           "modeChangeBpm": 120,
-          "height": 20,
+          "height": 19,
           "marginTop": 0,
           "marginBottom": 0
         }
@@ -378,7 +396,7 @@
           "modeChangePhysicalNote": "Pa",
           "modeChangeScale": "Diatonic",
           "modeChangeBpm": 120,
-          "height": 20,
+          "height": 19,
           "marginTop": 0,
           "marginBottom": 0
         }
@@ -398,7 +416,7 @@
         "modeChangePhysicalNote": "Pa",
         "modeChangeScale": "Diatonic",
         "modeChangeBpm": 120,
-        "height": 28.666667938232422,
+        "height": 29,
         "marginTop": 0,
         "marginBottom": 8
       },
@@ -413,7 +431,7 @@
         "modeChangePhysicalNote": "Pa",
         "modeChangeScale": "Diatonic",
         "modeChangeBpm": 120,
-        "height": 37.333335876464844,
+        "height": 38,
         "marginTop": 0,
         "marginBottom": 8
       },
@@ -428,7 +446,7 @@
         "modeChangePhysicalNote": "Pa",
         "modeChangeScale": "Diatonic",
         "modeChangeBpm": 120,
-        "height": 18.666667938232422,
+        "height": 19,
         "marginTop": 0,
         "marginBottom": 8
       },
@@ -444,7 +462,7 @@
         "note": "ModeSign.Pa",
         "fthoraAboveQuantitativeNeumeRight": "Spathi_Bottom",
         "quantitativeNeumeRight": "OligonPlusHypsiliRight",
-        "height": 41.86666666666667,
+        "height": 31.066666666666666,
         "marginTop": 0,
         "marginBottom": 0,
         "bpm": 120,
