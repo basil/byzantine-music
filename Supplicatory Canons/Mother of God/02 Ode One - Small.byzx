@@ -159,7 +159,7 @@
       "id": "footnote-text",
       "displayName": "Footnote Text",
       "parentStyleId": "default-text",
-      "fontSize": 13.333333333333334
+      "fontSize": 12.666666666666666
     },
     {
       "id": "footnote-body-marker",
@@ -170,7 +170,7 @@
       "id": "footnote-reference",
       "displayName": "Footnote Reference",
       "parentStyleId": "default-text",
-      "color": "#ED0000"
+      "color": "#C80831"
     }
   ],
   "initialMartyriaStyles": [
@@ -320,7 +320,7 @@
           "modeChangePhysicalNote": "Pa",
           "modeChangeScale": "Diatonic",
           "modeChangeBpm": 120,
-          "height": 26,
+          "height": 27,
           "marginTop": 0,
           "marginBottom": 0
         }
@@ -416,7 +416,7 @@
         "modeChangePhysicalNote": "Pa",
         "modeChangeScale": "Diatonic",
         "modeChangeBpm": 120,
-        "height": 29,
+        "height": 28.5,
         "marginTop": 0,
         "marginBottom": 8
       },
@@ -431,7 +431,7 @@
         "modeChangePhysicalNote": "Pa",
         "modeChangeScale": "Diatonic",
         "modeChangeBpm": 120,
-        "height": 19,
+        "height": 18.75,
         "marginTop": 0,
         "marginBottom": 8
       },
@@ -447,7 +447,7 @@
         "martyria": "ModeSign.Delta",
         "fthoraAboveQuantitativeNeumeRight": "DiatonicNiLow_Top",
         "quantitativeNeumeRight": "OligonPlusKentimaAbove",
-        "height": 31.066666666666666,
+        "height": 31.761791666666664,
         "marginTop": 0,
         "marginBottom": 8,
         "bpm": 180,
@@ -457,21 +457,6 @@
         "ambitusHighRootSign": "Alpha"
       },
       {
-        "id": 8,
-        "elementType": "RichTextBox",
-        "content": "<p class=\"neanes-paragraph-style-default-text\" style=\"text-align:center;\"><span style=\"color:rgb(200,8,49);font-family:'Valkyrie OT A Italic', Valkyrie OT,Neanes;font-style:italic;font-weight:400;\">The Heirmoi of the Canon are not chanted during the service of the Small or Great Supplicatory Canon. We include them, however, because this Canon is chanted with the Heirmoi as the first Canon during Matins for those feasts of Saints on which the Paraklitiki is not used and which do not have a special Canon to the Mother of God.</span></p>",
-        "contentBottom": "",
-        "contentLeft": "",
-        "contentRight": "",
-        "contentCenter": "",
-        "modeChangePhysicalNote": "Pa",
-        "modeChangeScale": "Diatonic",
-        "modeChangeBpm": 120,
-        "height": 76,
-        "marginTop": 0,
-        "marginBottom": 8
-      },
-      {
         "id": 10,
         "elementType": "DropCap",
         "content": "T",
@@ -479,6 +464,7 @@
       },
       {
         "id": 11,
+        "footnoteId": "60024eb3-ca48-4dca-ac0a-fe0a95a792d0",
         "elementType": "Note",
         "quantitativeNeume": "ElaphronPlusApostrophos",
         "ison": "Ison.Unison",
@@ -2960,5 +2946,31 @@
     "lyrics": {
       "text": "Trav-ers-ing the wa-ter as on dry land, and there-by es-cap-ing from the toils__ of E-gypt’s land, the Is-rael-ites cried a-loud, pro-claim-ing: Un-to our God and Re-deem-er let us now sing.\n\nMost Ho-ly Moth-er of God, save___ us.\n\nBy man-y temp-ta-tions am I dis-tressed; in search of sal-va-tion, un-to thee have I tak-en flight; O Moth-er of the Word, thou Ev-er-vir-gin, from all or-deals and af-flic-tions de-liv-er me.\n\nMost Ho-ly Moth-er of God, save___ us.\n\nAt-tacks of the pas-sions dis-qui-et me; my soul to re-ple-tion hath been filled with de-spond-en-cy; be-still them, O Maid-en, with the calm-ness of thine own Son and thy God, O all-blame-less one.\n\nGlo-ry to the Fa-ther, and to the Son, and to the Ho-ly Spir--it.\n\nTo Christ God, the Sav-iour, thou gav-est birth; I beg thee, O Vir-gin, from af-flic-tions de-liv-er me; for now un-to thee I flee for ref-uge, bring-ing to thee both my soul and my rea-son-ing.\n\nBoth now and ev-er, and un-to the ag-es of ag--es. A-men.\n\nDis-eased is my bod-y__ and my soul, do thou make me wor-thy of di-vine guid-ance and thy care, O thou who a-lone art God’s Moth-er, for thou art good and the Birth-giv-er of the Good."
     }
-  }
+  },
+  "footnotes": [
+    {
+      "id": "60024eb3-ca48-4dca-ac0a-fe0a95a792d0",
+      "staff": {
+        "elements": [
+          {
+            "id": 337,
+            "elementType": "TextBox",
+            "paragraphStyleId": "footnote-text",
+            "alignment": "left",
+            "content": "The Heirmoi of the Canon are not chanted during the service of the Small Supplicatory Canon. We include them, however, because this Canon is chanted with the Heirmoi as the first Canon during Matins for those feasts of Saints on which the Paraklitiki is not used and which do not have a special Canon to the Mother of God.",
+            "contentBottom": "",
+            "contentLeft": "",
+            "contentCenter": "",
+            "contentRight": "",
+            "height": 64,
+            "marginTop": 0,
+            "marginBottom": 0
+          }
+        ],
+        "lyrics": {
+          "text": ""
+        }
+      }
+    }
+  ]
 }

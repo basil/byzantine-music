@@ -159,7 +159,7 @@
       "id": "footnote-text",
       "displayName": "Footnote Text",
       "parentStyleId": "default-text",
-      "fontSize": 13.333333333333334
+      "fontSize": 12.666666666666666
     },
     {
       "id": "footnote-body-marker",
@@ -170,7 +170,7 @@
       "id": "footnote-reference",
       "displayName": "Footnote Reference",
       "parentStyleId": "default-text",
-      "color": "#ED0000"
+      "color": "#C80831"
     }
   ],
   "initialMartyriaStyles": [
@@ -320,7 +320,7 @@
           "modeChangePhysicalNote": "Pa",
           "modeChangeScale": "Diatonic",
           "modeChangeBpm": 120,
-          "height": 26,
+          "height": 27,
           "marginTop": 0,
           "marginBottom": 0
         }
@@ -416,7 +416,7 @@
         "modeChangePhysicalNote": "Pa",
         "modeChangeScale": "Diatonic",
         "modeChangeBpm": 120,
-        "height": 29,
+        "height": 28.5,
         "marginTop": 0,
         "marginBottom": 8
       },
@@ -431,7 +431,7 @@
         "modeChangePhysicalNote": "Pa",
         "modeChangeScale": "Diatonic",
         "modeChangeBpm": 120,
-        "height": 19,
+        "height": 18.75,
         "marginTop": 0,
         "marginBottom": 8
       },
@@ -445,7 +445,7 @@
         "scaleNote": "Ni",
         "martyria": "ModeSign.Delta",
         "note": "ModeSign.Ni",
-        "height": 31.066666666666666,
+        "height": 31.761791666666664,
         "marginTop": 0,
         "marginBottom": 8,
         "bpm": 120,
@@ -455,21 +455,6 @@
         "ambitusHighRootSign": "Alpha"
       },
       {
-        "id": 251,
-        "elementType": "RichTextBox",
-        "content": "<p class=\"neanes-paragraph-style-default-text\"><span style=\"color:#C80831;font-family:'Valkyrie OT A Italic', Valkyrie OT,Neanes;font-style:italic;font-weight:400;\">For the procession from the church to the cemetery, </span><span style=\"font-family:Valkyrie OT,Neanes;\">Holy God</span><span style=\"color:#C80831;font-family:'Valkyrie OT A Italic', Valkyrie OT,Neanes;font-style:italic;font-weight:400;\"> may be chanted, or the following hymn. Although the classical books provide an old </span><span style=\"color:#C80831;font-family:Valkyrie OT,Neanes;\">(</span><span style=\"color:#C80831;font-family:'Valkyrie OT A Italic', Valkyrie OT,Neanes;font-style:italic;font-weight:400;\">slow</span><span style=\"color:#C80831;font-family:Valkyrie OT,Neanes;\">)</span><span style=\"color:#C80831;font-family:'Valkyrie OT A Italic', Valkyrie OT,Neanes;font-style:italic;font-weight:400;\"> sticheraric setting, such a setting is now precluded by the use of conveyances. We therefore provide a new </span><span style=\"color:#C80831;font-family:Valkyrie OT,Neanes;\">(</span><span style=\"color:#C80831;font-family:'Valkyrie OT A Italic', Valkyrie OT,Neanes;font-style:italic;font-weight:400;\">brief</span><span style=\"color:#C80831;font-family:Valkyrie OT,Neanes;\">)</span><span style=\"color:#C80831;font-family:'Valkyrie OT A Italic', Valkyrie OT,Neanes;font-style:italic;font-weight:400;\"> sticheraric melody:</span></p>",
-        "contentBottom": "",
-        "contentLeft": "",
-        "contentRight": "",
-        "contentCenter": "",
-        "modeChangePhysicalNote": "Pa",
-        "modeChangeScale": "Diatonic",
-        "modeChangeBpm": 120,
-        "height": 76,
-        "marginTop": 0,
-        "marginBottom": 8
-      },
-      {
         "id": 228,
         "elementType": "DropCap",
         "content": "I",
@@ -477,6 +462,7 @@
       },
       {
         "id": 8,
+        "footnoteId": "402fd0df-4fd1-4b7a-8ebb-b3dedfbd0dea",
         "elementType": "Note",
         "quantitativeNeume": "Ison",
         "ison": "Ison.Ni"
@@ -2234,5 +2220,30 @@
     "lyrics": {
       "text": "I_ weep and___ I la--ment___ when__ I think up---on____ death, and be-hold___ our beau---ty, which was__ fash-ioned__ af---ter__ the__ im---age__ of___ God, ly-ing in the__ tomb dis-fig---ured,__ dis-hon-oured,____ be-reft__ of__ form.__ O won---der!__ What is this___ mys-ter--y that hath be--fall---en____ us? How have__ we__ been__ giv-en__ o----ver__ un-to cor--rup---tion? How have we been__ yoked__ to-geth---er__ with___ death? Of a truth, as__ it is__ writ----ten, it is by____ the__ com---mand__ of___ God, Who grant-eth rest__ to the___ de-part--------ed.____"
     }
-  }
+  },
+  "footnotes": [
+    {
+      "id": "402fd0df-4fd1-4b7a-8ebb-b3dedfbd0dea",
+      "staff": {
+        "elements": [
+          {
+            "id": 252,
+            "elementType": "TextBox",
+            "paragraphStyleId": "footnote-text",
+            "content": "For the procession from the church to the cemetery, “Holy God…” may be chanted, or the following hymn. Although the classical books provide an old (slow) sticheraric setting, such a setting is now precluded by the use of conveyances. We therefore provide a new (brief) sticheraric melody.",
+            "contentBottom": "",
+            "contentLeft": "",
+            "contentCenter": "",
+            "contentRight": "",
+            "height": 64,
+            "marginTop": 0,
+            "marginBottom": 0
+          }
+        ],
+        "lyrics": {
+          "text": ""
+        }
+      }
+    }
+  ]
 }
