@@ -1088,6 +1088,7 @@
       },
       {
         "id": 90,
+        "footnoteId": "cfdb4953-da70-4ad2-990d-4defaceb0a64",
         "elementType": "Note",
         "quantitativeNeume": "Apostrophos",
         "lyrics": "and"
@@ -1149,129 +1150,141 @@
         "rootSign": "SoftChromaticSquiggle",
         "scale": "SoftChromatic",
         "alignRight": true
-      },
-      {
-        "id": 119,
-        "elementType": "RichTextBox",
-        "content": "<p class=\"neanes-paragraph-style-default-text\"><span style=\"color:#C80831;font-family:'Valkyrie OT A Italic', Valkyrie OT,Neanes;font-style:italic;font-weight:400;\">Final time:</span></p>",
-        "contentBottom": "",
-        "contentLeft": "",
-        "contentRight": "",
-        "contentCenter": "",
-        "modeChangePhysicalNote": "Pa",
-        "modeChangeScale": "Diatonic",
-        "modeChangeBpm": 120,
-        "height": 19,
-        "marginTop": 12,
-        "marginBottom": 8
-      },
-      {
-        "id": 105,
-        "elementType": "Martyria",
-        "auto": true,
-        "note": "Ke",
-        "rootSign": "SoftChromaticSquiggle",
-        "scale": "SoftChromatic"
-      },
-      {
-        "id": 106,
-        "elementType": "Note",
-        "quantitativeNeume": "Ison",
-        "ison": "Ison.Ke",
-        "lyrics": "and"
-      },
-      {
-        "id": 107,
-        "elementType": "Note",
-        "quantitativeNeume": "Petasti",
-        "measureBarLeft": "MeasureBarTop",
-        "lyrics": "Who"
-      },
-      {
-        "id": 108,
-        "elementType": "Note",
-        "quantitativeNeume": "Apostrophos",
-        "lyrics": "a",
-        "isMelisma": true,
-        "isMelismaStart": true,
-        "isHyphen": true
-      },
-      {
-        "id": 109,
-        "elementType": "Note",
-        "quantitativeNeume": "Ison",
-        "lyrics": "lone"
-      },
-      {
-        "id": 110,
-        "elementType": "Note",
-        "quantitativeNeume": "Ison",
-        "vocalExpressionNeume": "Psifiston",
-        "measureBarLeft": "MeasureBarTop",
-        "ison": "Ison.Unison",
-        "lyrics": "art",
-        "isMelisma": true,
-        "isMelismaStart": true
-      },
-      {
-        "id": 111,
-        "elementType": "Note",
-        "quantitativeNeume": "Apostrophos",
-        "isMelisma": true
-      },
-      {
-        "id": 112,
-        "elementType": "Note",
-        "quantitativeNeume": "Apostrophos",
-        "lyrics": "our"
-      },
-      {
-        "id": 113,
-        "elementType": "Note",
-        "quantitativeNeume": "Oligon",
-        "timeNeume": "Dipli",
-        "measureBarLeft": "MeasureBarShortDouble",
-        "ison": "Ison.Thi",
-        "lyrics": "God.",
-        "isMelisma": true,
-        "isMelismaStart": true
-      },
-      {
-        "id": 114,
-        "elementType": "Note",
-        "quantitativeNeume": "KentemataPlusOligon",
-        "timeNeume": "Klasma_Top",
-        "vocalExpressionNeume": "Homalon",
-        "measureBarLeft": "MeasureBarShortTheseosAbove",
-        "isMelisma": true
-      },
-      {
-        "id": 115,
-        "elementType": "Note",
-        "quantitativeNeume": "Apostrophos",
-        "timeNeume": "Dipli",
-        "measureBarLeft": "MeasureBarShortDouble",
-        "ison": "Ison.Ke",
-        "isMelisma": true
-      },
-      {
-        "id": 117,
-        "elementType": "Note",
-        "quantitativeNeume": "VareiaDotted",
-        "measureBarRight": "MeasureBarTop"
-      },
-      {
-        "id": 116,
-        "elementType": "Martyria",
-        "auto": true,
-        "note": "Ke",
-        "rootSign": "SoftChromaticSquiggle",
-        "scale": "SoftChromatic",
-        "alignRight": true
       }
     ],
     "lyrics": {
-      "text": "The sol-diers stand-ing guard at Thy tomb, O my Sav-iour, be-came as dead on see-ing the light-ning-like An-gel who preached to the wom--en of Thine a-ris-ing, O Ho--ly Lord. Thee we glo--ri-fy, Who hast a-bol-ished cor-rup-tion; Thee do we__ a-dore, Who from the grave hast a-ris-en and Who a-lone art our God. \n\nand Who a-lone art__ our God.___"
+      "text": "The sol-diers stand-ing guard at Thy tomb, O my Sav-iour, be-came as dead on see-ing the light-ning-like An-gel who preached to the wom--en of Thine a-ris-ing, O Ho--ly Lord. Thee we glo--ri-fy, Who hast a-bol-ished cor-rup-tion; Thee do we__ a-dore, Who from the grave hast a-ris-en and Who a-lone art our God."
     }
-  }
+  },
+  "footnotes": [
+    {
+      "id": "cfdb4953-da70-4ad2-990d-4defaceb0a64",
+      "staff": {
+        "elements": [
+          {
+            "id": 119,
+            "elementType": "TextBox",
+            "paragraphStyleId": "footnote-text",
+            "content": "Final time:",
+            "contentBottom": "",
+            "contentLeft": "",
+            "contentCenter": "",
+            "contentRight": "",
+            "height": 15,
+            "marginTop": 0,
+            "marginBottom": 8
+          },
+          {
+            "id": 120,
+            "elementType": "Martyria",
+            "note": "Ke",
+            "rootSign": "SoftChromaticSquiggle",
+            "rootSignOverride": "SoftChromaticSquiggle",
+            "scale": "SoftChromatic",
+            "fthora": "SoftChromaticThi_Top",
+            "chromaticFthoraNote": "Thi"
+          },
+          {
+            "id": 121,
+            "elementType": "Note",
+            "quantitativeNeume": "Ison",
+            "ison": "Ison.Ke",
+            "lyrics": "and"
+          },
+          {
+            "id": 122,
+            "elementType": "Note",
+            "quantitativeNeume": "Petasti",
+            "measureBarLeft": "MeasureBarTop",
+            "lyrics": "Who"
+          },
+          {
+            "id": 123,
+            "elementType": "Note",
+            "quantitativeNeume": "Apostrophos",
+            "lyrics": "a",
+            "isMelisma": true,
+            "isMelismaStart": true,
+            "isHyphen": true
+          },
+          {
+            "id": 124,
+            "elementType": "Note",
+            "quantitativeNeume": "Ison",
+            "lyrics": "lone"
+          },
+          {
+            "id": 125,
+            "elementType": "Note",
+            "quantitativeNeume": "Ison",
+            "vocalExpressionNeume": "Psifiston",
+            "measureBarLeft": "MeasureBarTop",
+            "ison": "Ison.Unison",
+            "lyrics": "art",
+            "isMelisma": true,
+            "isMelismaStart": true
+          },
+          {
+            "id": 126,
+            "elementType": "Note",
+            "quantitativeNeume": "Apostrophos",
+            "isMelisma": true
+          },
+          {
+            "id": 127,
+            "elementType": "Note",
+            "quantitativeNeume": "Apostrophos",
+            "lyrics": "our"
+          },
+          {
+            "id": 128,
+            "elementType": "Note",
+            "quantitativeNeume": "Oligon",
+            "timeNeume": "Dipli",
+            "measureBarLeft": "MeasureBarShortDouble",
+            "ison": "Ison.Thi",
+            "lyrics": "God.",
+            "isMelisma": true,
+            "isMelismaStart": true
+          },
+          {
+            "id": 129,
+            "elementType": "Note",
+            "quantitativeNeume": "KentemataPlusOligon",
+            "timeNeume": "Klasma_Top",
+            "vocalExpressionNeume": "Homalon",
+            "measureBarLeft": "MeasureBarShortTheseosAbove",
+            "isMelisma": true
+          },
+          {
+            "id": 130,
+            "elementType": "Note",
+            "quantitativeNeume": "Apostrophos",
+            "timeNeume": "Dipli",
+            "measureBarLeft": "MeasureBarShortDouble",
+            "ison": "Ison.Ke",
+            "isMelisma": true
+          },
+          {
+            "id": 131,
+            "elementType": "Note",
+            "quantitativeNeume": "VareiaDotted",
+            "measureBarRight": "MeasureBarTop"
+          },
+          {
+            "id": 132,
+            "elementType": "Martyria",
+            "auto": true,
+            "note": "Ke",
+            "rootSign": "SoftChromaticSquiggle",
+            "scale": "SoftChromatic",
+            "alignRight": true
+          }
+        ],
+        "lyrics": {
+          "text": "and Who a-lone art__ our God.___"
+        }
+      }
+    }
+  ]
 }

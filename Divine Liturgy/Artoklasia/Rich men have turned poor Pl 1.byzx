@@ -659,6 +659,7 @@
       },
       {
         "id": 34,
+        "footnoteId": "c73c5196-c899-4d08-88b8-2e49500c779b",
         "elementType": "Note",
         "quantitativeNeume": "Apostrophos",
         "lyrics": "of"
@@ -717,129 +718,140 @@
         "rootSign": "Alpha",
         "scale": "Diatonic",
         "alignRight": true
-      },
-      {
-        "id": 60,
-        "elementType": "RichTextBox",
-        "content": "<p class=\"neanes-paragraph-style-default-text\"><span style=\"color:#C80831;font-family:'Valkyrie OT A Italic', Valkyrie OT,Neanes;font-style:italic;font-weight:400;\">Final time:</span></p>",
-        "contentBottom": "",
-        "contentLeft": "",
-        "contentRight": "",
-        "contentCenter": "",
-        "modeChangePhysicalNote": "Pa",
-        "modeChangeScale": "Diatonic",
-        "modeChangeBpm": 120,
-        "height": 19,
-        "marginTop": 12,
-        "marginBottom": 8
-      },
-      {
-        "id": 43,
-        "elementType": "Martyria",
-        "auto": true,
-        "note": "Ke",
-        "rootSign": "Alpha",
-        "scale": "Diatonic"
-      },
-      {
-        "id": 44,
-        "elementType": "Note",
-        "quantitativeNeume": "Apostrophos",
-        "ison": "Ison.Ke",
-        "lyrics": "of"
-      },
-      {
-        "id": 45,
-        "elementType": "Note",
-        "quantitativeNeume": "Oligon",
-        "measureBarLeft": "MeasureBarTop",
-        "lyrics": "an",
-        "isMelisma": true,
-        "isMelismaStart": true,
-        "isHyphen": true
-      },
-      {
-        "id": 46,
-        "elementType": "Note",
-        "quantitativeNeume": "KentemataPlusOligon",
-        "gorgonNeume": "Gorgon_Top",
-        "isMelisma": true,
-        "isHyphen": true
-      },
-      {
-        "id": 47,
-        "elementType": "Note",
-        "quantitativeNeume": "Apostrophos",
-        "lyrics": "y",
-        "isMelisma": true,
-        "isMelismaStart": true
-      },
-      {
-        "id": 48,
-        "elementType": "Note",
-        "quantitativeNeume": "RunningElaphron",
-        "lyrics": "good"
-      },
-      {
-        "id": 52,
-        "elementType": "Note",
-        "quantitativeNeume": "OligonPlusKentimaAbove",
-        "timeNeume": "Dipli",
-        "measureBarLeft": "MeasureBarShortDouble",
-        "lyrics": "thing.",
-        "isMelisma": true,
-        "isMelismaStart": true
-      },
-      {
-        "id": 53,
-        "elementType": "Note",
-        "quantitativeNeume": "Hyporoe",
-        "gorgonNeume": "Gorgon_Top",
-        "measureBarLeft": "MeasureBarShortTheseosAbove",
-        "isMelisma": true
-      },
-      {
-        "id": 54,
-        "elementType": "Note",
-        "quantitativeNeume": "Apostrophos",
-        "ison": "Ison.Thi",
-        "isMelisma": true
-      },
-      {
-        "id": 55,
-        "elementType": "Note",
-        "quantitativeNeume": "KentemataPlusOligon",
-        "gorgonNeume": "Argon",
-        "vocalExpressionNeume": "Homalon",
-        "isMelisma": true
-      },
-      {
-        "id": 56,
-        "elementType": "Note",
-        "quantitativeNeume": "Apostrophos",
-        "timeNeume": "Dipli",
-        "measureBarLeft": "MeasureBarShortDouble",
-        "ison": "Ison.Ke",
-        "isMelisma": true
-      },
-      {
-        "id": 58,
-        "elementType": "Note",
-        "quantitativeNeume": "VareiaDotted",
-        "measureBarRight": "MeasureBarTop"
-      },
-      {
-        "id": 57,
-        "elementType": "Martyria",
-        "auto": true,
-        "note": "Ke",
-        "rootSign": "Alpha",
-        "scale": "Diatonic",
-        "alignRight": true
       }
     ],
     "lyrics": {
-      "text": "Rich__ men have turned__ poor__ and gone hun--gry; but they that seek the Lord shall not be de-prived of an--y good thing. \n\nof an--y good thing._____"
+      "text": "Rich__ men have turned__ poor__ and gone hun--gry; but they that seek the Lord shall not be de-prived of an--y good thing."
     }
-  }
+  },
+  "footnotes": [
+    {
+      "id": "c73c5196-c899-4d08-88b8-2e49500c779b",
+      "staff": {
+        "elements": [
+          {
+            "id": 60,
+            "elementType": "TextBox",
+            "paragraphStyleId": "footnote-text",
+            "content": "Final time:",
+            "contentBottom": "",
+            "contentLeft": "",
+            "contentCenter": "",
+            "contentRight": "",
+            "height": 15,
+            "marginTop": 0,
+            "marginBottom": 8
+          },
+          {
+            "id": 61,
+            "elementType": "Martyria",
+            "note": "Ke",
+            "rootSign": "Alpha",
+            "rootSignOverride": "Alpha",
+            "scale": "Diatonic",
+            "fthora": "DiatonicPa_Top"
+          },
+          {
+            "id": 62,
+            "elementType": "Note",
+            "quantitativeNeume": "Apostrophos",
+            "ison": "Ison.Ke",
+            "lyrics": "of"
+          },
+          {
+            "id": 63,
+            "elementType": "Note",
+            "quantitativeNeume": "Oligon",
+            "measureBarLeft": "MeasureBarTop",
+            "lyrics": "an",
+            "isMelisma": true,
+            "isMelismaStart": true,
+            "isHyphen": true
+          },
+          {
+            "id": 64,
+            "elementType": "Note",
+            "quantitativeNeume": "KentemataPlusOligon",
+            "gorgonNeume": "Gorgon_Top",
+            "isMelisma": true,
+            "isHyphen": true
+          },
+          {
+            "id": 65,
+            "elementType": "Note",
+            "quantitativeNeume": "Apostrophos",
+            "lyrics": "y",
+            "isMelisma": true,
+            "isMelismaStart": true
+          },
+          {
+            "id": 66,
+            "elementType": "Note",
+            "quantitativeNeume": "RunningElaphron",
+            "lyrics": "good"
+          },
+          {
+            "id": 67,
+            "elementType": "Note",
+            "quantitativeNeume": "OligonPlusKentimaAbove",
+            "timeNeume": "Dipli",
+            "measureBarLeft": "MeasureBarShortDouble",
+            "lyrics": "thing.",
+            "isMelisma": true,
+            "isMelismaStart": true
+          },
+          {
+            "id": 68,
+            "elementType": "Note",
+            "quantitativeNeume": "Hyporoe",
+            "gorgonNeume": "Gorgon_Top",
+            "measureBarLeft": "MeasureBarShortTheseosAbove",
+            "isMelisma": true
+          },
+          {
+            "id": 69,
+            "elementType": "Note",
+            "quantitativeNeume": "Apostrophos",
+            "ison": "Ison.Thi",
+            "isMelisma": true
+          },
+          {
+            "id": 70,
+            "elementType": "Note",
+            "quantitativeNeume": "KentemataPlusOligon",
+            "gorgonNeume": "Argon",
+            "vocalExpressionNeume": "Homalon",
+            "isMelisma": true
+          },
+          {
+            "id": 71,
+            "elementType": "Note",
+            "quantitativeNeume": "Apostrophos",
+            "timeNeume": "Dipli",
+            "measureBarLeft": "MeasureBarShortDouble",
+            "ison": "Ison.Ke",
+            "isMelisma": true
+          },
+          {
+            "id": 72,
+            "elementType": "Note",
+            "quantitativeNeume": "VareiaDotted",
+            "measureBarRight": "MeasureBarTop"
+          },
+          {
+            "id": 73,
+            "elementType": "Martyria",
+            "auto": true,
+            "note": "Ke",
+            "rootSign": "Alpha",
+            "scale": "Diatonic",
+            "alignRight": true
+          }
+        ],
+        "lyrics": {
+          "text": "of an--y good thing._____"
+        }
+      }
+    }
+  ]
 }
