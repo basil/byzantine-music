@@ -1,7 +1,7 @@
 # Byzantine Music
 
 This repository contains Byzantine musical settings of Orthodox Christian liturgical texts.
-The musical settings are typeset with [Neanes](https://github.com/danielgarthur/neanes).
+The musical settings are typeset with [Neanes](https://neanes.github.io/neanes/).
 
 ## License
 
