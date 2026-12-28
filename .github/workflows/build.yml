@@ -40,6 +40,7 @@ jobs:
           fc-cache -f
           fc-list
 
+      # GitHub's runners come with Bazelisk, as "bazel".
       - name: Generate PDFs
         run: bazel build --keep_going //:pdfs
 

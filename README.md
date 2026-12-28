@@ -10,6 +10,24 @@ These texts may not be further reproduced without the prior written authorizatio
 
 The musical settings are copyright © [Basil Crow](https://basilcrow.com), under a [Creative Commons BY-NC-ND 4.0](http://creativecommons.org/licenses/by-nc-nd/4.0/?ref=chooser-v1) license.
 
+## Building
+
+The PDFs are built with [Bazel](https://bazel.build).
+To install it, get [Bazelisk](https://github.com/bazelbuild/bazelisk#installation), which downloads the right version of Bazel by itself:
+
+- On Linux, download `bazelisk-linux-amd64` (or `-arm64`) from its [latest release](https://github.com/bazelbuild/bazelisk/releases/latest), make it executable, and save it as `bazel` in a folder on your `PATH`.
+- On a Mac, run `brew install bazelisk`.
+
+Install the fonts that the scores use, then run:
+
+```sh
+bazel build //:pdfs
+```
+
+This downloads Neanes and puts the PDFs in `bazel-bin/`, in the same folders as the scores.
+After a change, it only renders the scores that changed, and the others in their batch.
+Bazel doesn't notice when the installed fonts change: run `bazel clean` after changing them.
+
 ## Contributing
 
 To propose and collaborate on changes to this repository, create a pull request.
