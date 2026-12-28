@@ -1,0 +1,5 @@
+module(name = "byzantine-music")
+
+neanes = use_repo_rule("//bazel:neanes.bzl", "neanes")
+
+neanes(name = "neanes")

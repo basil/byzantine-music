@@ -1,0 +1,8 @@
+load("//bazel:neanes.bzl", "score_pdfs")
+
+score_pdfs(
+    name = "pdfs",
+    # About 20 scores in each.
+    batches = 24,
+    srcs = glob(["**/*.byzx"]),
+)
