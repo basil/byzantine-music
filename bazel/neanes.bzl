@@ -1,13 +1,11 @@
 """Downloads a pinned release of Neanes, and renders scores with it."""
 
-_VERSION = "0.5.61"
-
-# (os, arch) -> (file, SHA-256). The hashes are the ones on GitHub's release page.
+# (os, arch) -> (release, file, SHA-256). Renovate keeps these up to date: see renovate.json.
 _FILES = {
-    ("linux", "x86_64"): ("Neanes-%s.AppImage", "e4d3009c386686e9294f44cd783c16ccce7154b00e6888bf3495daf230cadc80"),
-    ("linux", "aarch64"): ("Neanes-%s-arm64.AppImage", "0ec658c5c21effa8bf73b185cf7423e7a87b3c599abebeba007785119582307f"),
-    ("macos", "aarch64"): ("Neanes-%s-arm64-mac.zip", "c41f3b22b2951e09525df7a29b3dc131788bbe37d78fbf321cf1ed483e716737"),
-    ("macos", "x86_64"): ("Neanes-%s-mac.zip", "aeaf7311c32a958101bc74ff09da6b587f54ae8336ac32f51e49c91a2a297842"),
+    ("linux", "x86_64"): ("v0.5.61", "Neanes-%s.AppImage", "e4d3009c386686e9294f44cd783c16ccce7154b00e6888bf3495daf230cadc80"),
+    ("linux", "aarch64"): ("v0.5.61", "Neanes-%s-arm64.AppImage", "0ec658c5c21effa8bf73b185cf7423e7a87b3c599abebeba007785119582307f"),
+    ("macos", "aarch64"): ("v0.5.61", "Neanes-%s-arm64-mac.zip", "c41f3b22b2951e09525df7a29b3dc131788bbe37d78fbf321cf1ed483e716737"),
+    ("macos", "x86_64"): ("v0.5.61", "Neanes-%s-mac.zip", "aeaf7311c32a958101bc74ff09da6b587f54ae8336ac32f51e49c91a2a297842"),
 }
 
 def _neanes_impl(rctx):
@@ -15,10 +13,10 @@ def _neanes_impl(rctx):
     arch = {"amd64": "x86_64", "arm64": "aarch64"}.get(rctx.os.arch, rctx.os.arch)
     if (os, arch) not in _FILES:
         fail("Neanes has no build for %s on %s" % (os, arch))
-    file, sha256 = _FILES[(os, arch)]
-    file = file % _VERSION
+    release, file, sha256 = _FILES[(os, arch)]
+    file = file % release.removeprefix("v")
     rctx.download(
-        "https://github.com/neanes/neanes/releases/download/v%s/%s" % (_VERSION, file),
+        "https://github.com/neanes/neanes/releases/download/%s/%s" % (release, file),
         output = file,
         sha256 = sha256,
         executable = True,
@@ -40,7 +38,7 @@ def _neanes_impl(rctx):
 
     # Scores depend on this file only. The app next to it is never changed: a new version
     # changes the contents of this file, and so renders everything again.
-    rctx.file("neanes", "#!/bin/sh\n# %s %s\nexec '%s' \"$@\"\n" % (_VERSION, sha256, rctx.path(program)))
+    rctx.file("neanes", "#!/bin/sh\n# %s %s\nexec '%s' \"$@\"\n" % (release, sha256, rctx.path(program)))
     rctx.file("BUILD.bazel", 'exports_files(["neanes"], visibility = ["//visibility:public"])\n')
 
 neanes = repository_rule(implementation = _neanes_impl)
