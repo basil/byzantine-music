@@ -320,7 +320,7 @@
           "modeChangePhysicalNote": "Pa",
           "modeChangeScale": "Diatonic",
           "modeChangeBpm": 120,
-          "height": 26,
+          "height": 27,
           "marginTop": 0,
           "marginBottom": 0
         }
@@ -416,7 +416,7 @@
         "modeChangePhysicalNote": "Pa",
         "modeChangeScale": "Diatonic",
         "modeChangeBpm": 120,
-        "height": 29,
+        "height": 28.5,
         "marginTop": 0,
         "marginBottom": 8
       },
@@ -431,7 +431,7 @@
         "modeChangePhysicalNote": "Pa",
         "modeChangeScale": "Diatonic",
         "modeChangeBpm": 120,
-        "height": 19,
+        "height": 18.75,
         "marginTop": 0,
         "marginBottom": 8
       },
@@ -446,7 +446,7 @@
         "martyria": "ModeSign.SoftChromatic6",
         "note": "ModeSign.Pa",
         "fthoraAboveNote": "HardChromaticPa_Top",
-        "height": 31.066666666666666,
+        "height": 31.761791666666664,
         "marginTop": 0,
         "marginBottom": 8,
         "bpm": 120,
@@ -2209,7 +2209,7 @@
         "elementType": "Note",
         "quantitativeNeume": "Apostrophos",
         "timeNeume": "Klasma_Top",
-        "measureBarLeft": "MeasureBarTop",
+        "measureBarLeft": "MeasureBarShortDouble",
         "lyrics": "ev",
         "isMelisma": true,
         "isMelismaStart": true,
@@ -2220,7 +2220,7 @@
         "elementType": "Note",
         "quantitativeNeume": "Apostrophos",
         "timeNeume": "Klasma_Top",
-        "measureBarRight": "MeasureBarTop",
+        "measureBarRight": "MeasureBarShortTheseos",
         "lyrics": "er."
       },
       {
@@ -2241,9 +2241,9 @@
       {
         "id": 2451,
         "elementType": "Note",
-        "quantitativeNeume": "PetastiPlusKentimaAbove",
-        "timeNeume": "Klasma_Bottom",
-        "measureBarLeft": "MeasureBarTop",
+        "quantitativeNeume": "OligonPlusKentimaAbove",
+        "fthora": "DiatonicThi_Top",
+        "measureBarLeft": "MeasureBarShortTheseos",
         "ison": "Ison.Pa",
         "lyrics": "ouch",
         "isMelisma": true,
@@ -2251,28 +2251,38 @@
         "isHyphen": true
       },
       {
+        "id": 2905,
+        "elementType": "Note",
+        "quantitativeNeume": "Kentemata",
+        "isMelisma": true,
+        "isHyphen": true
+      },
+      {
         "id": 2452,
         "elementType": "Note",
-        "quantitativeNeume": "RunningElaphron",
+        "quantitativeNeume": "OligonPlusKentimaBelow",
+        "vocalExpressionNeume": "Psifiston",
+        "measureBarLeft": "MeasureBarShortDouble",
         "lyrics": "safe,"
       },
       {
         "id": 2453,
         "elementType": "Note",
-        "quantitativeNeume": "Oligon",
+        "quantitativeNeume": "Apostrophos",
         "lyrics": "O"
       },
       {
         "id": 2454,
         "elementType": "Note",
-        "quantitativeNeume": "Oligon",
-        "measureBarLeft": "MeasureBarTop",
+        "quantitativeNeume": "Apostrophos",
         "lyrics": "Lord,"
       },
       {
         "id": 2455,
         "elementType": "Note",
-        "quantitativeNeume": "Ison",
+        "quantitativeNeume": "Apostrophos",
+        "fthora": "HardChromaticThi_Top",
+        "chromaticFthoraNote": "Thi",
         "lyrics": "to"
       },
       {
@@ -4844,7 +4854,7 @@
       {
         "id": 2901,
         "elementType": "RichTextBox",
-        "content": "<p style=\"text-align:right;\"><span style=\"color:hsl(347,92%,41%);font-family:Valkyrie OT,Neanes;\"><span style=\"font-family:'Valkyrie OT A Italic', Valkyrie OT,Neanes;font-style:italic;font-weight:400;\">Asmaticon</span></span></p>",
+        "content": "<p style=\"text-align:right;\"><span style=\"color:hsl(347,92%,41%);font-family:'Valkyrie OT A Italic', Valkyrie OT,Neanes;font-style:italic;font-weight:400;\">Asmaticon</span></p>",
         "contentBottom": "<p style=\"text-align:right;\"><span class=\"neanes-ck-neume ck-widget\" style=\"color:#C80831;font-size:27.2px;height:15.333333333333334px;left:0em;line-height:15.333333333333334px;margin-left:-0.3em;margin-right:0em;top:-0.29em;\" neumetype=\"martyria\" martyrianote=\"Pa\" martyriarootsign=\"Squiggle\" contenteditable=\"false\"></span>&nbsp;&nbsp;<span class=\"neanes-ck-neume ck-widget\" style=\"color:#C80831;font-size:24px;height:15.333333333333334px;left:0em;line-height:15.333333333333334px;margin-left:0em;margin-right:0em;top:-0.15em;\" neumetype=\"single\" neume=\"Moderate\" contenteditable=\"false\"></span></p>",
         "contentLeft": "",
         "contentRight": "",
