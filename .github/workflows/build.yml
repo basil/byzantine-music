@@ -17,26 +17,9 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    env:
-      DISPLAY: ':99.0'
-      APPIMAGE_EXTRACT_AND_RUN: 1
     steps:
       - name: Check out
         uses: actions/checkout@v6
-
-      - name: Start Xvfb
-        run: Xvfb :99 -screen 0 1024x768x24 > /dev/null 2>&1 &
-
-      - name: Get the latest AppImage
-        run: |
-          asset=$(gh release view --repo neanes/neanes --json assets \
-            --jq '.assets[].name | select(endswith(".AppImage")) | select(contains("arm64") | not)')
-          gh release download --repo neanes/neanes --pattern "$asset" --output neanes-cli
-        env:
-          GH_TOKEN: ${{ github.token }}
-
-      - name: Make AppImage Executable
-        run: chmod +x neanes-cli
 
       - name: Download fonts
         run: |
@@ -52,16 +35,12 @@ jobs:
           fc-cache -f
           fc-list
 
+      # GitHub's runners come with Bazelisk, as "bazel".
       - name: Generate PDFs
-        run: find . -type f -name '*.byzx' -print0 | xargs -0 ./neanes-cli --no-sandbox --silent-pdf
+        run: bazel build --keep_going //:pdfs
 
-      - name: Move PDFs to target directory
-        run: |
-          while IFS= read -r -d '' FILE; do
-            TARGET_DIR="target/$(dirname "${FILE}")"
-            mkdir -p "${TARGET_DIR}"
-            mv "${FILE}" "${TARGET_DIR}"
-          done < <(find . -type f -name '*.pdf' -print0)
+      - name: Copy PDFs to target directory
+        run: rsync -rLm --include='*/' --include='*.pdf' --exclude='*' bazel-bin/ target/
 
       - name: Set up SSH
         run: |

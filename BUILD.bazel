@@ -1,0 +1,8 @@
+load("@rules_neanes//neanes:defs.bzl", "neanes_pdf")
+
+neanes_pdf(
+    name = "pdfs",
+    # About 20 scores in each.
+    batches = 24,
+    srcs = glob(["**/*.byzx"]),
+)
