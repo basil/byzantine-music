@@ -1,6 +1,6 @@
-load("//bazel:neanes.bzl", "score_pdfs")
+load("@rules_neanes//neanes:defs.bzl", "neanes_pdf")
 
-score_pdfs(
+neanes_pdf(
     name = "pdfs",
     # About 20 scores in each.
     batches = 24,

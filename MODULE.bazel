@@ -1,5 +1,10 @@
 module(name = "byzantine-music")
 
-neanes = use_repo_rule("//bazel:neanes.bzl", "neanes")
+bazel_dep(name = "rules_neanes", version = "0.1.0")
 
-neanes(name = "neanes")
+# Until it's in the Bazel Central Registry.
+git_override(
+    module_name = "rules_neanes",
+    commit = "b85d97b009240e31af8021f532896ba59f32235b",
+    remote = "https://github.com/phaedon/rules_neanes.git",
+)

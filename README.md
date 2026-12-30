@@ -18,13 +18,13 @@ To install it, get [Bazelisk](https://github.com/bazelbuild/bazelisk#installatio
 - On Linux, download `bazelisk-linux-amd64` (or `-arm64`) from its [latest release](https://github.com/bazelbuild/bazelisk/releases/latest), make it executable, and save it as `bazel` in a folder on your `PATH`.
 - On a Mac, run `brew install bazelisk`.
 
-Install the fonts that the scores use, then run:
+Install the fonts that the scores use, and on Linux also Xvfb (`sudo apt-get install xvfb`), then run:
 
 ```sh
 bazel build //:pdfs
 ```
 
-This downloads Neanes and puts the PDFs in `bazel-bin/`, in the same folders as the scores.
+This downloads Neanes, with [rules_neanes](https://github.com/phaedon/rules_neanes), and puts the PDFs in `bazel-bin/`, in the same folders as the scores.
 After a change, it only renders the scores that changed, and the others in their batch.
 Bazel doesn't notice when the installed fonts change: run `bazel clean` after changing them.
 

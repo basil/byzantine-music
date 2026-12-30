@@ -1,8 +1,2 @@
-# Neanes needs the screen and the installed fonts, so it doesn't run in Bazel's sandbox.
-build --strategy=Neanes=local
-build --action_env=DISPLAY
-build --action_env=HOME
-build --action_env=XAUTHORITY
-
-# There are no dependencies to lock.
+# The versions of everything are in MODULE.bazel.
 common --lockfile_mode=off
